@@ -1,20 +1,20 @@
 {
-  "name": "connected_components_3d",
-  "package": "connected-components-3d",
-  "version": "1.0.0",
-  "title": "مكتبة connected_components_3d — مكتبة cc3d للغة APL للغة APL",
-  "description": "مكتبة cc3d للغة APL. كلمات عربية للغة APL تلف حزمة cc3d.",
-  "entry": "connected_components_3d_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "connected-components-3d"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "connected_components_3d"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-connected_components_3d"
+ "name": "connected_components_3d",
+ "package": "connected-components-3d",
+ "version": "1.0.0",
+ "title": "مكتبة connected_components_3d للغة APL",
+ "description": "مكتبة cc3d للغة APL. كلمات عربية للغة APL تلف حزمة cc3d.",
+ "entry": "connected_components_3d_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "connected-components-3d"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "connected_components_3d"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-connected_components_3d"
 }
