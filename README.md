@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة connected_components_3d للغة APL
 
 مكتبة cc3d للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cc3d`.
